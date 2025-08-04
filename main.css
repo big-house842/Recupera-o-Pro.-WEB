@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.answer-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 10px;
+}
+
+.answer-text{
+    display: inline-block;
+}
+
+
+.answer-button{
+    display: inline-block;
+    cursor: pointer;
+}
+
+.basic-text{
+    padding-left: 100px;
+}
+
+.question{
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+.correct-answer{
+    cursor: pointer;
+}
+.correct-answer:active{
+    background-color: green;
+}

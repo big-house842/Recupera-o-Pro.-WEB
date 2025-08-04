@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <script src="main.js"></script>
+    <link rel="stylesheet" href="main.css">
+    <title>Quiz</title>
+</head>
+
+<body>
+    <h1 style="padding-left: 150px;">Quiz IFPR</h1>
+
+    <div id="answerList"></div>
+
+    <div class="question">
+        <div>
+            <p class="question-text">
+                <Strong>Primeira pergunta:</Strong> Quem está fazendo a prova?
+            </p>
+        </div>
+
+        <div>
+            <div class="answer-grid">
+                <p class="answer-text" >Takaki</p>
+                <button class="answer-button" onclick="ChooseFirst()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text">Renan</p>
+                <button class="answer-button" onclick="ChooseSecond()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text">Marcelo</p>
+                <button class="answer-button" onclick="ChooseThird()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text" id="correct">Gabriel</p>
+                <button class="correct-answer" onclick="ChooseFourth()">&#10003;</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="question">
+        <div>
+            <p class="question-text">
+                <Strong>Segunda pergunta:</Strong> Onde está ocorrendo a prova?
+            </p>
+        </div>
+
+        <div>
+            <div class="answer-grid">
+                <p class="answer-text">Templo Bíblico</p>
+                <button class="answer-button" onclick="Choose()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text">Casa do Renan</p>
+                <button class="answer-button" onclick="Choose()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text" id="correct">IFPR Cascavel</p>
+                <button class="correct-answer" onclick="Choose()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text">Nave espacial</p>
+                <button class="answer-button" onclick="Choose()">&#10003;</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="question">
+        <div>
+            <p class="question-text">
+                <Strong>Terceira pergunta:</Strong> Quem aplica a prova?
+            </p>
+        </div>
+
+        <div>
+            <div class="answer-grid">
+                <p class="answer-text" id="correct">Lorde Fernandão</p>
+                <button class="correct-answer" onclick="Choose()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text">Lelo Hansein</p>
+                <button class="answer-button" onclick="Choose()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text">Magrão</p>
+                <button class="answer-button" onclick="Choose()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text">Ricardinho skatista</p>
+                <button class="answer-button" onclick="Choose()">&#10003;</button>
+            </div>
+        </div>
+    </div>
+    <div class="question">
+        <div>
+            <p class="question-text">
+                <Strong>Quarta pergunta:</Strong> Qual o nome do aluno mais genial da escola?
+            </p>
+        </div>
+
+        <div>
+            <div class="answer-grid">
+                <p class="answer-text" id="correct">GENEX</p>
+                <button class="correct-answer" onclick="Choose()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text">LORENZINI BANANINI</p>
+                <button class="answer-button" onclick="Choose()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text">MUMBARAKZAGA</p>
+                <button class="answer-button" onclick="Choose()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text">BASTIÃO</p>
+                <button class="answer-button" onclick="Choose()">&#10003;</button>
+            </div>
+        </div>
+    </div>
+    <div class="question">
+        <div>
+            <p class="question-text">
+                <Strong>Quinta pergunta:</Strong> Qual o signo mais legal?
+            </p>
+        </div>
+
+        <div>
+            <div class="answer-grid">
+                <p class="answer-text" >Touro</p>
+                <button class="answer-button" onclick="Choose()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text">Capricórnio</p>
+                <button class="answer-button" onclick="Choose()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text">Gêmeos</p>
+                <button class="answer-button" onclick="Choose()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text" id="correct" >Aquário</p>
+                <button class="correct-answer" onclick="Choose()">&#10003;</button>
+            </div>
+        </div>
+    </div>
+    <div class="question">
+        <div>
+            <p class="question-text">
+                <Strong>Sexta pergunta:</Strong> Pessoa mais legal da história?
+            </p>
+        </div>
+
+        <div>
+            <div class="answer-grid">
+                <p class="answer-text" id="correct" >Lorde Doutor Fernandão</p>
+                <button class="correct-answer" onclick="Choose()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text">Canteta azul</p>
+                <button class="answer-button" onclick="Choose()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text">Igão 3K</p>
+                <button class="answer-button" onclick="Choose()">&#10003;</button>
+            </div>
+
+            <div class="answer-grid">
+                <p class="answer-text">Mao Tse Tung</p>
+                <button class="answer-button" onclick="Choose()">&#10003;</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="AnswersList"></div>
+
+</body>
+
+</html>
